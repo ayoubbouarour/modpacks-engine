@@ -1,0 +1,28 @@
+{
+  "events": [
+    [0, [["FocusCamera", "1,0,0", "4,CLASSIC"],["SetCameraBop", "4", "1"]]],
+    [1081.395, [["ZoomCamera", "1.1,24,expoOut", ""]]],
+    [1116.279, [["ShakeCam", "0.03", "2"]]],
+    [1639.535, [["FocusCamera", "0,200,0", "4,CLASSIC"]]],
+    [1918.605, [["Play Animation", "scaredEvent", "boyfriend"]]],
+    [3593.023, [["FocusCamera", "1,0,0", "4,CLASSIC"]]],
+    [10011.628, [["ZoomCamera", "1.2,24,expoOut", ""]]],
+    [14476.744, [["ZoomCamera", "1.3,24,expoOut", ""]]],
+    [18383.721, [["ZoomCamera", "1,8,expoOut", ""]]],
+    [18418.605, [["ShakeCam", "0", "2"]]],
+    [18802.326, [["ZoomCamera", "1.1,2,expoIn", ""]]],
+    [18941.86, [["ZoomCamera", "1.5,130,linear", ""]]],
+    [18959.302, [["ShakeCam", "0.03", "2"]]],
+    [20058.14, [["FocusCamera", "0,150,0", "4,CLASSIC"]]],
+    [20093.023, [["Play Animation", "moreScaredEvent", "boyfriend"]]],
+    [21488.372, [["FocusCamera", "1,0,0", "4,CLASSIC"]]],
+    [27767.442, [["SetCameraBop", "4", "0"]]],
+    [27802.326, [["ShakeCam", "0", "4"]]],
+    [27837.209, [["ZoomCamera", "1,2,INSTANT", ""]]],
+    [27872.093, [["FocusCamera", "0,0,0", "4,INSTANT"]]],
+    [27889.535, [["Play Animation", "confusedEventAnim", "dad"]]],
+    [28988.372, [["FocusCamera", "1,0,0", "4,INSTANT"]]],
+    [29127.907, [["Play Animation", "whatEventAnim", "dad"]]],
+    [29337.209, [["ShakeCam", "0.05", "1"]]]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+	"name": "VS Nonsense V1.5 PE PORT",
+	"description": "Port By Juann xdd",
+	"restart":false,
+	"runsGlobally": false,
+	"color": [170, 0, 255],
+	"discordRPC": "863222024192262205",
+	"iconFramerate": 10
+}

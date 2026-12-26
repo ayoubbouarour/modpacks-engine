@@ -1,0 +1,135 @@
+{
+	"animations": [
+		{
+			"offsets": [0, 0],
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+			"fps": 24,
+			"anim": "danceRight",
+			"loop": false,
+			"name": "idle"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33],
+			"fps": 24,
+			"anim": "danceLeft",
+			"loop": false,
+			"name": "idle"
+		},
+		{
+			"offsets": [10, 4],
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+			"fps": 24,
+			"anim": "danceRight-sweat",
+			"loop": false,
+			"name": "sweat idle"
+		},
+		{
+			"offsets": [10, 4],
+			"indices": [16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31],
+			"fps": 24,
+			"anim": "danceLeft-sweat",
+			"loop": false,
+			"name": "sweat idle"
+		},
+		{
+			"offsets": [151, -33],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "left note"
+		},
+		{
+			"offsets": [78, -148],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "down note"
+		},
+		{
+			"offsets": [33, 55],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "up note"
+		},
+		{
+			"offsets": [6, -19],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "right note"
+		},
+		{
+			"offsets": [-1, 0],
+			"indices": [],
+			"fps": 24,
+			"anim": "boredEventAnim",
+			"loop": false,
+			"name": "boredEvent"
+		},
+		{
+			"offsets": [11, -2],
+			"indices": [],
+			"fps": 24,
+			"anim": "sweatEventAnim",
+			"loop": false,
+			"name": "sweatEvent"
+		},
+		{
+			"offsets": [6, -19],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT-sweat",
+			"loop": false,
+			"name": "sweat right note"
+		},
+		{
+			"offsets": [151, -33],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT-sweat",
+			"loop": false,
+			"name": "sweat left note"
+		},
+		{
+			"offsets": [33, 55],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP-sweat",
+			"loop": false,
+			"name": "sweat up note"
+		},
+		{
+			"offsets": [78, -148],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN-sweat",
+			"loop": false,
+			"name": "sweat down note"
+		},
+		{
+			"offsets": [80, -1],
+			"indices": [],
+			"fps": 24,
+			"anim": "sangEventAnim",
+			"loop": false,
+			"name": "Didntwesangthis"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/nonsense,characters/nonsense_sweat,characters/nonsense_events,characters/nonsense_didntwesangthis",
+	"position": [0, 0],
+	"healthicon": "nonsense",
+	"flip_x": false,
+	"healthbar_colors": [255, 0, 0],
+	"camera_position": [0, 0],
+	"sing_duration": 8,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

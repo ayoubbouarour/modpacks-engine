@@ -1,0 +1,30 @@
+{
+  "events": [
+    [6, [["FocusCamera", "1,0,0", "4,INSTANT"],["SetCameraBop", "4", "1"]]],
+    [18, [["ZoomCamera", "1,0.001,INSTANT", ""]]],
+    [36, [["ZoomCamera", "1.1,64,cubeOut", ""]]],
+    [4071, [["SetCameraBop", "1", "3"]]],
+    [4286, [["ZoomCamera", "1.05,4,expoOut", ""]]],
+    [4571, [["FocusCamera", "1,0,0", "24,expoOut"], ["ZoomCamera", "1.1,4,expoOut", ""]]],
+    [4631, [["SetCameraBop", "4", "1"]]],
+    [8000, [["ZoomCamera", "1.2,24,expoOut", ""]]],
+    [9143, [["FocusCamera", "0,0,0", "24,expoOut"], ["ZoomCamera", "1.1,24,expoOut", ""]]],
+    [12571, [["ZoomCamera", "1.2,24,expoOut", ""]]],
+    [13714, [["FocusCamera", "1,0,0", "24,expoOut"], ["ZoomCamera", "1.1,24,expoOut", ""]]],
+    [18286, [["FocusCamera", "0,0,0", "24,expoOut"]]],
+    [22857, [["FocusCamera", "0,20,0", "32,cubeIn"], ["ZoomCamera", "1.2,32,cubeIn", ""]]],
+    [25143, [["FocusCamera", "1,0,0", "24,expoOut"], ["Play Animation", "lmao", "dad"]]],
+    [27429, [["ZoomCamera", "1,24,expoOut", ""]]],
+    [30857, [["ZoomCamera", "1.1,24,expoOut", ""]]],
+    [32000, [["FocusCamera", "0,0,0", "24,expoOut"], ["ZoomCamera", "1,24,expoOut", ""]]],
+    [35429, [["ZoomCamera", "1.1,24,expoOut", ""]]],
+    [36429, [["SetCameraBop", "1", "1.5"]]],
+    [36571, [["ZoomCamera", "1,24,expoOut", ""], ["FocusCamera", "1,0,0", "24,expoOut"]]],
+    [37714, [["ZoomCamera", "1.2,255,cubeInOut", ""]]],
+    [41143, [["FocusCamera", "0,0,0", "24,expoOut"]]],
+    [45714, [["FocusCamera", "1,0,0", "24,expoOut"]]],
+    [50000, [["FocusCamera", "0,0,0", "24,expoOut"]]],
+    [54679, [["SetCameraBop", "4", "1"]]],
+    [54857, [["ZoomCamera", "1,24,expoOut", ""]]]
+  ]
+}

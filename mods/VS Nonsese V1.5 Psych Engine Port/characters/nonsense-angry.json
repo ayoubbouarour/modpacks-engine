@@ -1,0 +1,183 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "danceRight",
+			"fps": 24,
+			"name": "idle angry n stuff",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "danceLeft",
+			"fps": 24,
+			"name": "idle angry n stuff",
+			"indices": [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+		},
+		{
+			"loop": false,
+			"offsets": [131, -33],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left note angry",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [137, -43],
+			"anim": "singLEFT-mad",
+			"fps": 24,
+			"name": "left note mad penis",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [137, -43],
+			"anim": "singLEFT-mad-loop",
+			"fps": 24,
+			"name": "left note mad penis",
+			"indices": [2, 3]
+		},
+		{
+			"loop": false,
+			"offsets": [90, -148],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down note angry",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [34, -149],
+			"anim": "singDOWN-mad",
+			"fps": 24,
+			"name": "down note madcopy",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [34, -149],
+			"anim": "singDOWN-mad-loop",
+			"fps": 24,
+			"name": "down note madcopy",
+			"indices": [2, 3]
+		},
+		{
+			"loop": false,
+			"offsets": [5, 55],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up note angry",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [55, 55],
+			"anim": "singUP-mad",
+			"fps": 24,
+			"name": "up note madder mad mmad",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [55, 55],
+			"anim": "singUP-mad-loop",
+			"fps": 24,
+			"name": "up note madder mad mmad",
+			"indices": [2, 3]
+		},
+		{
+			"loop": false,
+			"offsets": [-11, -19],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right note angry",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-11, -19],
+			"anim": "singRIGHT-mad",
+			"fps": 24,
+			"name": "right note mad pissed fard",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [-11, -19],
+			"anim": "singRIGHT-mad-loop",
+			"fps": 24,
+			"name": "right note mad pissed fard",
+			"indices": [2, 3]
+		},
+		{
+			"loop": false,
+			"offsets": [-4, -51],
+			"anim": "angryEventAnim",
+			"fps": 24,
+			"name": "angryEventTransition",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [40, -5],
+			"anim": "breatherEventAnim",
+			"fps": 24,
+			"name": "breatherEventAnim",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [11, -14],
+			"anim": "getoutEventAnim",
+			"fps": 24,
+			"name": "getoutEventAnim",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, -12],
+			"anim": "contextualGood",
+			"fps": 24,
+			"name": "contextual Response Good0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [17, 0],
+			"anim": "contextualBad",
+			"fps": 24,
+			"name": "contextual Response Bad0",
+			"indices": []
+		},
+		{
+			"offsets": [-12, -8],
+			"indices": [],
+			"fps": 24,
+			"anim": "danceLeft-mad",
+			"loop": true,
+			"name": "idle mad pissed whatever"
+		},
+		{
+			"offsets": [-12, -8],
+			"indices": [],
+			"fps": 24,
+			"anim": "danceRight-mad",
+			"loop": true,
+			"name": "idle mad pissed whatever"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/nonsense_angry,characters/nonsense_mad,characters/nonsense_event_contextual,characters/contextual_responses",
+	"position": [0, 0],
+	"healthicon": "nonsense",
+	"flip_x": false,
+	"healthbar_colors": [255, 0, 0],
+	"camera_position": [0, 0],
+	"sing_duration": 8,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

@@ -1,0 +1,24 @@
+{
+	"songs": [
+		[
+			"gibberish",
+			"nonsense-god",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"get-out",
+			"nonsense",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"difficulties": "Hard",
+	"hideStoryMode": true
+}

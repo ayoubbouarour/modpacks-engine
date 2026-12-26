@@ -1,0 +1,45 @@
+{
+	"songs": [
+		[
+			"reoccurance",
+			"nonsense",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"baffled",
+			"nonsense",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"contextual",
+			"nonsense",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"hideFreeplay": false,
+	"weekBackground": "",
+	"difficulties": "Hard",
+	"weekCharacters": [
+		"nonsense",
+		"bflol",
+		"gflol"
+	],
+	"storyName": "nonsense",
+	"weekName": "vs nonsense v1.5",
+	"hideStoryMode": false,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

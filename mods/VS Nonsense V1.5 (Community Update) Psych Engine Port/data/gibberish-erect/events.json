@@ -1,0 +1,33 @@
+{
+  "events": [
+    [0, [["FocusCamera", "1,0,0", "24,expoOut"],["SetCameraBop", "4", "1"]]],
+    [70, [["SetCameraBop", "1", "1.4"]]],
+    [4465, [["ZoomCamera", "1.1,24,expoOut", ""]]],
+    [6698, [["ZoomCamera", "1,24,expoOut", ""]]],
+    [8930, [["FocusCamera", "0,0,0", "24,expoOut"]]],
+    [13395, [["ZoomCamera", "1.1,24,expoOut", ""]]],
+    [15628, [["ZoomCamera", "1,24,expoOut", ""]]],
+    [17860, [["ZoomCamera", "1.2,4,expoOut", ""]]],
+    [18419, [["ZoomCamera", "1.25,4,expoOut", ""]]],
+    [18977, [["FocusCamera", "1,0,0", "24,expoOut"], ["ZoomCamera", "1,24,expoOut", ""]]],
+    [27907, [["FocusCamera", "0,0,0", "24,expoOut"]]],
+    [36837, [["FocusCamera", "1,0,0", "24,expoOut"]]],
+    [45907, [["FocusCamera", "0,0,0", "24,expoOut"]]],
+    [53372, [["ScrollSpeed", "3,1,linear", "opponent"]]],
+    [54140, [["ZoomCamera", "1.1,8,cubeIn", ""]]],
+    [54698, [["FocusCamera", "1,0,0", "24,expoOut"], ["ZoomCamera", "1.2,8,elasticOut", ""], ["ShakeCam", "0.01", "2"]]],
+    [56930, [["FocusCamera", "0,0,0", "24,expoOut"], ["ShakeCam", "0", "0.001"]]],
+    [59163, [["FocusCamera", "1,0,0", "24,expoOut"], ["ShakeCam", "0.005", "0.5"]]],
+    [61395, [["ShakeCam", "0", "0.001"], ["FocusCamera", "0,0,0", "24,expoOut"]]],
+    [62512, [["ShakeCam", "0.005", "0.5"]]],
+    [63628, [["FocusCamera", "1,0,0", "24,expoOut"]]],
+    [65860, [["FocusCamera", "0,0,0", "24,expoOut"]]],
+    [68093, [["FocusCamera", "1,0,0", "24,expoOut"]]],
+    [70326, [["FocusCamera", "0,0,0", "24,expoOut"]]],
+    [72453, [["SetCameraBop", "4", "1"]]],
+    [72558, [["FocusCamera", "1,0,0", "24,expoOut"], ["ShakeCam", "0", "0.001"], ["ZoomCamera", "1,24,expoOut", ""]]],
+    [73674, [["ShakeCam", "0.005", "0.5"]]],
+    [74163, [["ShakeCam", "0", "0.001"]]],
+    [74791, [["FocusCamera", "0,0,0", "24,expoOut"]]]
+  ]
+}
