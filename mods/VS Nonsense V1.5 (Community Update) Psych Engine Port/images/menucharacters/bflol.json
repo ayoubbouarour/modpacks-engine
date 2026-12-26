@@ -1,0 +1,12 @@
+{
+	
+	"image": "bflol",
+	"position": [
+		50,
+		0
+	],
+	"scale": 1,
+	"idle_anim": "idle",
+	"confirm_anim": "confirm",
+	"antialiasing": false
+}
