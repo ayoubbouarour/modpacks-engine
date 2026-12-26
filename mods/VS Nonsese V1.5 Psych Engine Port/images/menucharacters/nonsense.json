@@ -1,0 +1,12 @@
+{
+	
+	"image": "nonsense",
+	"position": [
+		170,
+		170
+	],
+	"scale": 0.5,
+	"idle_anim": "loop",
+	"confirm_anim": "loop",
+	"antialiasing": false
+}
